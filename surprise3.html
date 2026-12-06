@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY HEART</title>
+</head>
+<body>
+
+    <style>
+        body{
+            background-color: #ffe6ef;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container{
+            background-color: white;
+            max-width: 400px;
+            margin: 100px auto;
+            padding: 35px 20px;
+            border-radius: 25px;
+            box-shadow: 0 5px 20px #e8b6c8;
+        }
+
+        h1{
+            color: #e75480;
+        }
+
+        p{
+            color: #777;
+            font-size: 17px;
+        }
+
+        .herz{
+            font-size: 50px;
+        }
+
+        button{
+            padding: 15px 30px;
+            border: none;
+            border-radius: 15px;
+            font-size: 18px;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        #yes{
+            background-color: #e75480;
+            color: white;
+        }
+        #no{
+            background-color: #eeeeee;
+            color: #555;
+        }
+
+        button:hover{
+            transform: scale(1.08);
+        }
+
+        #answer{
+            color: #e75480;
+            margin-top: 25px;
+        }
+
+    </style>
+
+    
+</body>
+<div class="container">
+    <div class="herz">❤️</div>
+     <h1> Ich habe eine Frage an dich...</h1>
+    
+     <p> Du bist mir unglaublich wichtig.
+         Ich bin froh, dass es dich gibt.
+         Deshalb möchte ich dich etwas fragen...
+     </p>
+
+     <h1> Möchest du mit mir zusammen sein?</h1>
+
+     <button id="yes" onclick="ja()">JA❤️</button>
+    <button id="no" onclick="nein()">NEIN💔</button>
+
+     <h2 id="antwort"></h2>
+
+</div>
+
+<script>
+    function ja(){
+        document.getElementById("antwort").innerHTML = "JAAAAAA, Ich liebe dich so sehr ❤️";
+    }
+    function nein(){
+        document.getElementById("antwort").innerHTML = "NICHT MÖGLICH!😂❤️, VERSUCH ES NOCHMAL!";
+    }
+    </script>
+</html>

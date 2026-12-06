@@ -1,0 +1,42 @@
+
+
+
+.container{
+    text-align: center;
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+
+
+.heart-line{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px auto;
+}
+
+.heart-line span:not(.heart){
+    width: 100px;
+    height: 2px;
+    background: white;
+}
+
+.heart{
+    font-size: 40px;
+    color: white;
+}
+
+
+
+.Liebesbrief{
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border: 2px solid #e99;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgb(140, 86, 140);
+    line-height: 1.8;
+}
